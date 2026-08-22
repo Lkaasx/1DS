@@ -17,3 +17,4 @@ $nome = "joao";
 $sobrenome = "silva";
 
 echo $nome.$sobrenome;
+echo "Deu certo o git";
